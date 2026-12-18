@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "organization": "Drillable",
+  "website": "https://drillable.com/",
+  "github_repo": "https://github.com/drillablehq/systems",
+  "reports": [
+    {
+      "id": "SYS-001",
+      "slug": "001_sqlite_18970dac1",
+      "target": "SQLite 3.47.0 – 3.56.0 trunk",
+      "title": "SQLite Query Planner Regression (~470x Slower): termCanDriveIndex() Drops Indexed Join Columns From Multi-Column Automatic Indexes",
+      "short_result": "0.070s (3.46.1) -> 33.09s (trunk 3.56.0, 471x slower) on 25-line SQL reproducer; commit 18970dac1",
+      "status": "REPORTED_UPSTREAM",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://sqlite.org/forum/forumpost/3bd15b7376e4cfec2756c0428981e0b53c59d65e059624f6f810675a912570d0",
+      "upstream_label": "SQLite Forum",
+      "path": "reports/001_sqlite_18970dac1",
+      "readme": "reports/001_sqlite_18970dac1/README.md",
+      "reproducer": "reports/001_sqlite_18970dac1/repro.sql",
+      "verify_script": "reports/001_sqlite_18970dac1/verify.py",
+      "tags": ["sqlite", "query-planner", "performance-regression", "sql"]
+    }
+  ]
+}

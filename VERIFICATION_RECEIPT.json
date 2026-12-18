@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp_utc": "2026-12-18T14:13:36Z",
+  "all_passed": true,
+  "total_reports": 1,
+  "reports": [
+    {
+      "id": "SYS-001",
+      "slug": "001_sqlite_18970dac1",
+      "passed": true,
+      "sha256": "be0c3d4210d9ac8b255ebaa7afb55c819a272c1d57a0b3ebe74e2dd2a89811f8",
+      "elapsed_s": 12.43
+    }
+  ]
+}
