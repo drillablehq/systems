@@ -1,7 +1,8 @@
 # SYS-004 — WebKit JavaScriptCore `String.prototype.replace` Ignores and Fails to Update `lastIndex` on Sticky (`/y`) RegExps
 
 - **ID:** `SYS-004` | **Target:** WebKit JavaScriptCore (`jsc 330854@main` trunk & shipping macOS Safari / JavaScriptCore)
-- **Status:** Verified live on shipping macOS JavaScriptCore and WebKit `main` (`RegExpObjectInlines.h:127–152`); `0` matching bugs on WebKit Bugzilla and `0/4,502` coverage in stock `test262`.
+- **Status:** Reported upstream on WebKit Bugzilla (`2026-12-18`); regression test PR opened on `tc39/test262`.
+- **Upstream Issue:** [WebKit Bugzilla #336791](https://bugs.webkit.org/show_bug.cgi?id=336791) | **Standards Test PR:** [tc39/test262#5241](https://github.com/tc39/test262/pull/5241)
 - **Minimal Reproducer:** [repro.js](repro.js) | **Standalone Verifier:** [verify.py](verify.py)
 
 ---
