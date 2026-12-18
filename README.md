@@ -11,6 +11,7 @@ Minimal, self-contained bug reproducers, performance regressions, and verificati
 | ID | Target | Finding | Measured Impact | Upstream Thread | Reproducer |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`SYS-001`** | **SQLite `3.47.0 – 3.56.0` trunk** | [`termCanDriveIndex()` drops already-indexed join columns from multi-column automatic indexes](reports/001_sqlite_18970dac1/README.md) | `0.070s -> 33.09s` (**`471x` slower** on trunk `8a1d77e8ea`) | [SQLite Forum](https://sqlite.org/forum/forumpost/3bd15b7376e4cfec2756c0428981e0b53c59d65e059624f6f810675a912570d0) | [`repro.sql`](reports/001_sqlite_18970dac1/repro.sql) / [`verify.py`](reports/001_sqlite_18970dac1/verify.py) |
+| **`SYS-002`** | **SciPy `1.13.1 – 1.18.1`** | [`solve_ivp(method="Radau", t_eval=...)` silently returns `O(1)` interpolation error on stiff forced ODEs](reports/002_scipy_radau_teval/README.md) | `1.48` error on `cos(t)` at `rtol=1e-6` (`BDF`: `2.79e-7`) | [scipy#27263](https://github.com/scipy/scipy/issues/27263) | [`repro.py`](reports/002_scipy_radau_teval/repro.py) / [`verify.py`](reports/002_scipy_radau_teval/verify.py) |
 
 ---
 

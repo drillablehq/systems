@@ -20,5 +20,8 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install Python verifier dependencies
+        run: python3 -m pip install --upgrade pip numpy scipy
+
       - name: Run standalone systems reproducers and hygiene checks
         run: python3 verify_all.py

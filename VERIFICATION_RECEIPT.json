@@ -1,15 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "timestamp_utc": "2026-12-18T14:13:36Z",
+  "timestamp_utc": "2026-12-18T15:37:42Z",
   "all_passed": true,
-  "total_reports": 1,
+  "total_reports": 2,
   "reports": [
     {
       "id": "SYS-001",
       "slug": "001_sqlite_18970dac1",
       "passed": true,
       "sha256": "be0c3d4210d9ac8b255ebaa7afb55c819a272c1d57a0b3ebe74e2dd2a89811f8",
-      "elapsed_s": 12.43
+      "elapsed_s": 11.85
+    },
+    {
+      "id": "SYS-002",
+      "slug": "002_scipy_radau_teval",
+      "passed": true,
+      "sha256": "516a41c43f0f968e1c4338fecd771a563bcf6255c36be5eb35a3ac48f8a97ce0",
+      "elapsed_s": 0.46
     }
   ]
 }

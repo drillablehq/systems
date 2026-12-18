@@ -19,6 +19,22 @@
       "reproducer": "reports/001_sqlite_18970dac1/repro.sql",
       "verify_script": "reports/001_sqlite_18970dac1/verify.py",
       "tags": ["sqlite", "query-planner", "performance-regression", "sql"]
+    },
+    {
+      "id": "SYS-002",
+      "slug": "002_scipy_radau_teval",
+      "target": "SciPy 1.13.1 – 1.18.1 (solve_ivp Radau)",
+      "title": "SciPy solve_ivp(method=\"Radau\", t_eval=...) Silently Returns O(1) Interpolation Error on Stiff Forced ODEs",
+      "short_result": "1.48 error on cos(t) at rtol=1e-6 (BDF: 2.79e-7, LSODA: 5.39e-7); shared with Hairer RADAU5 dense output",
+      "status": "REPORTED_UPSTREAM",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/scipy/scipy/issues/27263",
+      "upstream_label": "scipy#27263",
+      "path": "reports/002_scipy_radau_teval",
+      "readme": "reports/002_scipy_radau_teval/README.md",
+      "reproducer": "reports/002_scipy_radau_teval/repro.py",
+      "verify_script": "reports/002_scipy_radau_teval/verify.py",
+      "tags": ["scipy", "ode", "radau", "numerical-analysis"]
     }
   ]
 }
