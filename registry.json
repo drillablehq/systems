@@ -83,6 +83,22 @@
       "reproducer": "reports/005_ripgrep_globset_class_escape/repro.sh",
       "verify_script": "reports/005_ripgrep_globset_class_escape/verify.py",
       "tags": ["ripgrep", "globset", "gitignore", "rust"]
+    },
+    {
+      "id": "SYS-006",
+      "slug": "006_stalwart_mail_auth_spf_macros",
+      "target": "stalwartlabs/mail-auth main (f5e8ac08, v0.17.3+)",
+      "title": "stalwartlabs/mail-auth SPF Macro Parser Accepts RFC 7208 §7.1 Syntax Errors (%{d0}, Unclosed %{d, Out-of-Order Transformers)",
+      "short_result": "src/spf/parse.rs:828-864 silently accepts & expands %{d0}, %{d00}, unclosed %{d at EOF, %{dr2}, %{d.2}, %{d2.r3} (merges into num_parts=23), and %{drr} instead of PermError",
+      "status": "REPORTED_UPSTREAM",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/stalwartlabs/mail-auth/issues/78",
+      "upstream_label": "mail-auth#78",
+      "path": "reports/006_stalwart_mail_auth_spf_macros",
+      "readme": "reports/006_stalwart_mail_auth_spf_macros/README.md",
+      "reproducer": "reports/006_stalwart_mail_auth_spf_macros/repro.rs",
+      "verify_script": "reports/006_stalwart_mail_auth_spf_macros/verify.py",
+      "tags": ["mail-auth", "stalwart", "spf", "rfc-7208", "rust"]
     }
   ]
 }
