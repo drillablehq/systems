@@ -67,6 +67,22 @@
       "reproducer": "reports/004_webkit_jsc_sticky_replace/repro.js",
       "verify_script": "reports/004_webkit_jsc_sticky_replace/verify.py",
       "tags": ["webkit", "javascriptcore", "safari", "regexp", "ecma-262"]
+    },
+    {
+      "id": "SYS-005",
+      "slug": "005_ripgrep_globset_class_escape",
+      "target": "ripgrep 16.0.0 (globset / ignore crates, HEAD 669cb4c755)",
+      "title": "ripgrep (globset) Ignores Backslash Escapes Inside Bracket Expressions in .gitignore ([a\\-z], [\\]])",
+      "short_result": "parse_class() omits backslash_escape handling: [a\\-z].txt turns into ASCII range \\..z (silently hiding m.txt/_.txt while failing to ignore -.txt); git & pathspec pass 7/7",
+      "status": "REPORTED_UPSTREAM",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/BurntSushi/ripgrep/issues/3668",
+      "upstream_label": "ripgrep#3668",
+      "path": "reports/005_ripgrep_globset_class_escape",
+      "readme": "reports/005_ripgrep_globset_class_escape/README.md",
+      "reproducer": "reports/005_ripgrep_globset_class_escape/repro.sh",
+      "verify_script": "reports/005_ripgrep_globset_class_escape/verify.py",
+      "tags": ["ripgrep", "globset", "gitignore", "rust"]
     }
   ]
 }
