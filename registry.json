@@ -51,6 +51,22 @@
       "reproducer": "reports/003_scipy_expm_1181/repro.py",
       "verify_script": "reports/003_scipy_expm_1181/verify.py",
       "tags": ["scipy", "linalg", "expm", "numerical-analysis", "regression"]
+    },
+    {
+      "id": "SYS-004",
+      "slug": "004_webkit_jsc_sticky_replace",
+      "target": "WebKit JavaScriptCore (shipping macOS Safari & trunk 330854@main)",
+      "title": "WebKit JSC String.prototype.replace Ignores and Fails to Update lastIndex on Sticky (/y) RegExps",
+      "short_result": "\"ba\".replace(/a/y, \"X\") at lastIndex=1 returns \"ba\" (lastIndex=1) instead of \"bX\" (lastIndex=2); isSymbolReplaceFastAndNonObservable omits !regExp()->sticky()",
+      "status": "VERIFIED_READY_TO_FILE",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/WebKit/WebKit/blob/main/Source/JavaScriptCore/runtime/RegExpObjectInlines.h#L127-L152",
+      "upstream_label": "WebKit JSC (ready to file)",
+      "path": "reports/004_webkit_jsc_sticky_replace",
+      "readme": "reports/004_webkit_jsc_sticky_replace/README.md",
+      "reproducer": "reports/004_webkit_jsc_sticky_replace/repro.js",
+      "verify_script": "reports/004_webkit_jsc_sticky_replace/verify.py",
+      "tags": ["webkit", "javascriptcore", "safari", "regexp", "ecma-262"]
     }
   ]
 }

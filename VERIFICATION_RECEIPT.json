@@ -1,29 +1,36 @@
 {
   "schema_version": "1.0.0",
-  "timestamp_utc": "2026-12-18T15:43:36Z",
+  "timestamp_utc": "2026-12-18T18:38:46Z",
   "all_passed": true,
-  "total_reports": 3,
+  "total_reports": 4,
   "reports": [
     {
       "id": "SYS-001",
       "slug": "001_sqlite_18970dac1",
       "passed": true,
       "sha256": "be0c3d4210d9ac8b255ebaa7afb55c819a272c1d57a0b3ebe74e2dd2a89811f8",
-      "elapsed_s": 26.63
+      "elapsed_s": 5.47
     },
     {
       "id": "SYS-002",
       "slug": "002_scipy_radau_teval",
       "passed": true,
       "sha256": "516a41c43f0f968e1c4338fecd771a563bcf6255c36be5eb35a3ac48f8a97ce0",
-      "elapsed_s": 1.49
+      "elapsed_s": 0.26
     },
     {
       "id": "SYS-003",
       "slug": "003_scipy_expm_1181",
       "passed": true,
       "sha256": "dfa6ccd61a7188dc3a50ad06414fb715cd83f19605b3387fbc855588a442d1c2",
-      "elapsed_s": 1.14
+      "elapsed_s": 0.12
+    },
+    {
+      "id": "SYS-004",
+      "slug": "004_webkit_jsc_sticky_replace",
+      "passed": true,
+      "sha256": "5a3c7da818bfdf9f28374b3f6f588681577ffa213e0dd34f15927f80051fc6c6",
+      "elapsed_s": 0.05
     }
   ]
 }
