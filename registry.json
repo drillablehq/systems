@@ -35,6 +35,22 @@
       "reproducer": "reports/002_scipy_radau_teval/repro.py",
       "verify_script": "reports/002_scipy_radau_teval/verify.py",
       "tags": ["scipy", "ode", "radau", "numerical-analysis"]
+    },
+    {
+      "id": "SYS-003",
+      "slug": "003_scipy_expm_1181",
+      "target": "SciPy 1.18.1 (linalg.expm C rewrite)",
+      "title": "SciPy 1.18.1 linalg.expm Accuracy Regression (~18,569 ULPs on Decoupled 3x3 Symmetric Matrix)",
+      "short_result": "9,836x worse than SciPy 1.13.1 (1.9 -> 18,569 ULPs at x=16); caught on 15 SuiteSparse matrices (HB/lns_131)",
+      "status": "REPORTED_UPSTREAM",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/scipy/scipy/issues/27267",
+      "upstream_label": "scipy#27267",
+      "path": "reports/003_scipy_expm_1181",
+      "readme": "reports/003_scipy_expm_1181/README.md",
+      "reproducer": "reports/003_scipy_expm_1181/repro.py",
+      "verify_script": "reports/003_scipy_expm_1181/verify.py",
+      "tags": ["scipy", "linalg", "expm", "numerical-analysis", "regression"]
     }
   ]
 }
