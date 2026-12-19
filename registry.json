@@ -99,6 +99,22 @@
       "reproducer": "reports/006_stalwart_mail_auth_spf_macros/repro.rs",
       "verify_script": "reports/006_stalwart_mail_auth_spf_macros/verify.py",
       "tags": ["mail-auth", "stalwart", "spf", "rfc-7208", "rust"]
+    },
+    {
+      "id": "SYS-007",
+      "slug": "007_ical_js_byweekno_bymonth",
+      "target": "kewisch/ical.js main (e6b2e619, Mozilla Thunderbird RFC 5545 engine)",
+      "title": "kewisch/ical.js Silently Drops BYWEEKNO When Combined With BYMONTH in FREQ=YEARLY",
+      "short_result": "expand_year_days() clobbers monthIdx, indexes validWeeks[weekIdx], rejects weekno>=52, and deletes parts.BYWEEKNO instead of intersecting; fix PR #1125 (+9/-39 LOC, 7 tests)",
+      "status": "FIX_PR_OPENED",
+      "date_published": "2026-12-18",
+      "upstream_url": "https://github.com/kewisch/ical.js/pull/1125",
+      "upstream_label": "ical.js#1125",
+      "path": "reports/007_ical_js_byweekno_bymonth",
+      "readme": "reports/007_ical_js_byweekno_bymonth/README.md",
+      "reproducer": "reports/007_ical_js_byweekno_bymonth/repro.js",
+      "verify_script": "reports/007_ical_js_byweekno_bymonth/verify.py",
+      "tags": ["ical.js", "thunderbird", "rfc-5545", "rrule", "javascript"]
     }
   ]
 }

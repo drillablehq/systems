@@ -1,50 +1,57 @@
 {
   "schema_version": "1.0.0",
-  "timestamp_utc": "2026-12-18T23:54:11Z",
+  "timestamp_utc": "2026-12-19T04:42:49Z",
   "all_passed": true,
-  "total_reports": 6,
+  "total_reports": 7,
   "reports": [
     {
       "id": "SYS-001",
       "slug": "001_sqlite_18970dac1",
       "passed": true,
       "sha256": "be0c3d4210d9ac8b255ebaa7afb55c819a272c1d57a0b3ebe74e2dd2a89811f8",
-      "elapsed_s": 6.97
+      "elapsed_s": 5.92
     },
     {
       "id": "SYS-002",
       "slug": "002_scipy_radau_teval",
       "passed": true,
       "sha256": "516a41c43f0f968e1c4338fecd771a563bcf6255c36be5eb35a3ac48f8a97ce0",
-      "elapsed_s": 0.61
+      "elapsed_s": 0.83
     },
     {
       "id": "SYS-003",
       "slug": "003_scipy_expm_1181",
       "passed": true,
       "sha256": "dfa6ccd61a7188dc3a50ad06414fb715cd83f19605b3387fbc855588a442d1c2",
-      "elapsed_s": 0.23
+      "elapsed_s": 0.18
     },
     {
       "id": "SYS-004",
       "slug": "004_webkit_jsc_sticky_replace",
       "passed": true,
       "sha256": "5a3c7da818bfdf9f28374b3f6f588681577ffa213e0dd34f15927f80051fc6c6",
-      "elapsed_s": 0.37
+      "elapsed_s": 0.06
     },
     {
       "id": "SYS-005",
       "slug": "005_ripgrep_globset_class_escape",
       "passed": true,
       "sha256": "4efc29de07c1de7706ee677f575e03426d22085675dba772fd31ef587eacc475",
-      "elapsed_s": 0.08
+      "elapsed_s": 0.05
     },
     {
       "id": "SYS-006",
       "slug": "006_stalwart_mail_auth_spf_macros",
       "passed": true,
       "sha256": "3d64730aaad2149435228956990c36f91be928ec8feab4b802113db38ba71c27",
-      "elapsed_s": 0.03
+      "elapsed_s": 0.02
+    },
+    {
+      "id": "SYS-007",
+      "slug": "007_ical_js_byweekno_bymonth",
+      "passed": true,
+      "sha256": "f1a9ae0bd408bf29c55955ab929e3931c247c5b1d9f41bcd6df5d781bd0e40f2",
+      "elapsed_s": 0.02
     }
   ]
 }
